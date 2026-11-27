@@ -118,3 +118,6 @@ print(plan)
 
 # Output
 <img width="470" height="90" alt="image" src="https://github.com/user-attachments/assets/3c3a726c-dcda-487b-97e3-8aaf3ff47963" />
+
+# Result:
+Therefore,Implementation of Classical Planning Algorithm is implemetated successfully.
